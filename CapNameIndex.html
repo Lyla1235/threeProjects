@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+    let lowerNames = ["bridgette", "kenan", "marianna", "vaughn", "santana", "margo", "colten", "randy", "makenna", "diane", "brennan", "ileana", "kailee", "vincent", "jairo", "regina", "charlotte", "hamza", "emmalee", "fletcher", "haily", "violet", "kendall", "stefany", "konnor", "sydney", "jovan", "jesse", "jonatan", "dorien"]
+        let upperNames = lowerNames.map(function(up){
+            return up.charAt(0).toUpperCase() + up.slice(1);
+        });
+        for (i = 0; i < lowerNames.length; i++) {
+            document.writeln(`${lowerNames[i]} to ${upperNames[i]} <br>`)
+        }
+    </script>
+</body>
+</html>

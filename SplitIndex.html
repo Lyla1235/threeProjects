@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let text = "Dog Cat Panda Hippo Giraffe Lynx Tiger Wolf";
+        let animals = text.split(' ');
+
+        for (i = 0; i < animals.length; i++){
+            let size = animals[i].length;
+            document.writeln(`The length of the word ${animals[i]} is ${size}. <br>`);
+        }
+
+    </script>
+</body>
+</html>

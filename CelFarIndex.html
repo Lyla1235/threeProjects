@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <table id="tempTable">
+        <tr>
+            <th>Celsius (°C)</th>
+            <th>Farenheit (°F)</th>
+        </tr>
+    </table>
+    <script>
+        let celsius = [0,10,20,30,40]
+        let farenheit = celsius.map(function(convert) {
+            return (convert * 9/5) + 32 
+        });
+        let table = document.getElementById("tempTable");
+
+        for (let i = 0; i< celsius.length; i++) {
+            let row = "<tr> <td>" + celsius[i] + "</td><td>" + farenheit[i].toFixed(1) + "</td> </tr>";
+            table.innerHTML += row;
+        }
+    </script>
+</body>
+</html>
